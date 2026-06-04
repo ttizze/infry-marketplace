@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "infry-cloudflare-api": {
+      "type": "http",
+      "url": "https://mcp.cloudflare.com/mcp",
+      "note": "Official Cloudflare API MCP server for Infry. Uses Cloudflare OAuth during plugin setup or first connection, and provides authenticated access to Cloudflare API operations."
+    }
+  }
+}

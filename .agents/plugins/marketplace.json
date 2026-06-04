@@ -1,0 +1,20 @@
+{
+  "name": "infry",
+  "interface": {
+    "displayName": "Infry"
+  },
+  "plugins": [
+    {
+      "name": "infry",
+      "source": {
+        "source": "local",
+        "path": "./plugins/infry"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

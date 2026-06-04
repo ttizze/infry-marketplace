@@ -1,0 +1,27 @@
+{
+  "name": "infry",
+  "version": "0.1.0+codex.20260604121634",
+  "description": "Manage Cloudflare Registrar domains and DNS from Codex.",
+  "author": {
+    "name": "Tomoki Takate"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Infry",
+    "shortDescription": "Check, register, and configure domains on Cloudflare.",
+    "longDescription": "Infry gives Codex a local CLI for Cloudflare Registrar and DNS work: domain search, authoritative availability checks, guarded registration, registration status, zone setup, and DNS records.",
+    "developerName": "Tomoki Takate",
+    "category": "Productivity",
+    "capabilities": [
+      "Search",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Check if a domain is available with Infry.",
+      "Register a Cloudflare domain with Infry.",
+      "Add DNS records for a domain with Infry."
+    ],
+    "brandColor": "#F38020"
+  }
+}
